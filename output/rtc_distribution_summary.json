@@ -1,0 +1,148 @@
+{
+  "active_visible_share_of_stats_balance_pct": 0.2098402834866973,
+  "active_visible_total_rtc": 931.588781,
+  "active_visible_wallets": 21,
+  "bucket_counts": {
+    "(0, 1)": 8,
+    "0": 2,
+    "[1, 10)": 3,
+    "[10, 100)": 6,
+    "[100, 1000)": 2
+  },
+  "concentration": {
+    "top_10_share_active_visible_pct": 99.66144751157108,
+    "top_10_share_non_founder_pct": 99.67139118170839,
+    "top_1_share_active_visible_pct": 55.97400426401227,
+    "top_1_share_non_founder_pct": 57.860610926637314,
+    "top_5_share_active_visible_pct": 94.62291957335195,
+    "top_5_share_non_founder_pct": 91.49981880116694
+  },
+  "coverage_note": "Public /api/miners currently exposes the active-visible miner set. /api/stats reports broader network totals, but no public all-wallet/rich-list endpoint was available at snapshot time.",
+  "device_family_counts": {
+    "ARM": 3,
+    "Apple Silicon": 9,
+    "PowerPC": 1,
+    "Windows": 4,
+    "x86": 3,
+    "x86_64": 1
+  },
+  "endpoints": {
+    "epoch": "https://rustchain.org/epoch",
+    "miners": "https://rustchain.org/api/miners?limit=1000",
+    "stats": "https://50.28.86.131/api/stats",
+    "wallet_balance": "https://rustchain.org/wallet/balance?miner_id=<miner>"
+  },
+  "epoch": {
+    "blocks_per_epoch": 144,
+    "enrolled_miners": 24,
+    "epoch": 179,
+    "epoch_pot": 1.5,
+    "slot": 25881,
+    "total_supply_rtc": 8388608
+  },
+  "founder_like_share_active_visible_pct": 65.60602075348521,
+  "founder_like_total_rtc": 611.178329,
+  "founder_like_wallets": 3,
+  "gini_active_visible": 0.8506728821730336,
+  "gini_non_founder_visible": 0.8208346101157911,
+  "network_stats": {
+    "block_time": 600,
+    "chain_id": "rustchain-mainnet-v2",
+    "epoch": 179,
+    "features": [
+      "RIP-0005",
+      "RIP-0008",
+      "RIP-0009",
+      "RIP-0142",
+      "RIP-0143",
+      "RIP-0144"
+    ],
+    "pending_withdrawals": 0,
+    "security": [
+      "no_mock_sigs",
+      "mandatory_admin_key",
+      "replay_protection",
+      "validated_json"
+    ],
+    "total_balance": 443951.354583,
+    "total_miners": 768,
+    "version": "2.2.1-security-hardened"
+  },
+  "non_founder_visible_total_rtc": 320.410452,
+  "non_founder_visible_wallets": 18,
+  "snapshot_utc": "2026-05-31T13:53:18+00:00",
+  "stats_total_balance_rtc": 443951.354583,
+  "stats_total_miners": 768,
+  "top_10_non_founder": [
+    {
+      "amount_rtc": 185.391445,
+      "device_family": "Apple Silicon",
+      "miner": "RTC5800896ed658aa511D029361b6d7388ddb29248B",
+      "rank": 1,
+      "share_non_founder_pct": 57.860610926637314
+    },
+    {
+      "amount_rtc": 60.000116,
+      "device_family": "ARM",
+      "miner": "RTC74b80ab40602e5ae31819912b2fca974484e5dab",
+      "rank": 2,
+      "share_non_founder_pct": 18.72601709010416
+    },
+    {
+      "amount_rtc": 25.187576,
+      "device_family": "Windows",
+      "miner": "RTC1c5093d221006a8c83132b808b86739cb26e809e",
+      "rank": 3,
+      "share_non_founder_pct": 7.8610344459050285
+    },
+    {
+      "amount_rtc": 12.595846,
+      "device_family": "Apple Silicon",
+      "miner": "RTC219810c1e939b0f1a8887a5528949da0e5c97b78",
+      "rank": 4,
+      "share_non_founder_pct": 3.9311595240969224
+    },
+    {
+      "amount_rtc": 10.0,
+      "device_family": "Windows",
+      "miner": "bb",
+      "rank": 5,
+      "share_non_founder_pct": 3.120996814423519
+    },
+    {
+      "amount_rtc": 10.0,
+      "device_family": "Windows",
+      "miner": "trawolta",
+      "rank": 6,
+      "share_non_founder_pct": 3.120996814423519
+    },
+    {
+      "amount_rtc": 9.342515,
+      "device_family": "Apple Silicon",
+      "miner": "RTC14f06ee294f327f5685d3de5e1ed501cffab33e7",
+      "rank": 7,
+      "share_non_founder_pct": 2.915795955370395
+    },
+    {
+      "amount_rtc": 5.0,
+      "device_family": "Windows",
+      "miner": "RTC",
+      "rank": 8,
+      "share_non_founder_pct": 1.5604984072117596
+    },
+    {
+      "amount_rtc": 1.220267,
+      "device_family": "Apple Silicon",
+      "miner": "claw-qinlingrongdeMacBook-Pro-48097",
+      "rank": 9,
+      "share_non_founder_pct": 0.3808449419746145
+    },
+    {
+      "amount_rtc": 0.61979,
+      "device_family": "x86",
+      "miner": "t40-thinkpad-banias",
+      "rank": 10,
+      "share_non_founder_pct": 0.1934362615611553
+    }
+  ]
+}

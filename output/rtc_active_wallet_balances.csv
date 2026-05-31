@@ -1,0 +1,22 @@
+miner,amount_rtc,amount_i64,founder_like,device_family,device_arch,hardware_type,antiquity_multiplier,first_attest,last_attest
+modern-sophia-Pow-9862e3be,521.447544,521447544,True,x86,broadwell,x86-64 (Modern),1.05,1774820901,1780235436
+RTC5800896ed658aa511D029361b6d7388ddb29248B,185.391445,185391445,False,Apple Silicon,M2,Apple Silicon (Modern),1.2,1779259415,1780235400
+power8-s824-sophia,89.469822,89469822,True,PowerPC,POWER8,PowerPC (Vintage),2.0,1774820803,1780235596
+RTC74b80ab40602e5ae31819912b2fca974484e5dab,60.000116,60000116,False,ARM,aarch64,Unknown/Other,0.0005,1779887624,1780235049
+RTC1c5093d221006a8c83132b808b86739cb26e809e,25.187576,25187576,False,Windows,"Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",Unknown/Other,0.8,1779401934,1780235102
+RTC219810c1e939b0f1a8887a5528949da0e5c97b78,12.595846,12595846,False,Apple Silicon,default,Apple Silicon (Modern),1.2,1779174317,1780235600
+bb,10.0,10000000,False,Windows,"Intel64 Family 6 Model 165 Stepping 3, GenuineIntel",Unknown/Other,0.8,1774820765,1780235471
+trawolta,10.0,10000000,False,Windows,"Intel64 Family 6 Model 165 Stepping 3, GenuineIntel",Unknown/Other,0.8,1774820529,1780235345
+RTC14f06ee294f327f5685d3de5e1ed501cffab33e7,9.342515,9342515,False,Apple Silicon,M4,Apple Silicon (Modern),1.05,1774820922,1780234346
+RTC,5.0,5000000,False,Windows,"Intel64 Family 6 Model 42 Stepping 7, GenuineIntel",Unknown/Other,1.1,1774820784,1780235271
+claw-qinlingrongdeMacBook-Pro-48097,1.220267,1220267,False,Apple Silicon,default,Apple Silicon (Modern),1.2,1774820446,1780235083
+t40-thinkpad-banias,0.61979,619790,False,x86,pentium_m_banias,x86-64 (Modern),1.9,1779906847,1780235333
+claw-pumba-MacBookPro-77693,0.391445,391445,False,Apple Silicon,default,Apple Silicon (Modern),1.2,1778677728,1780235560
+modern-sophiacore-3a168058,0.260963,260963,True,x86_64,modern,x86-64 (Modern),0.8,1774820787,1780235564
+still_worthy,0.260963,260963,False,x86,modern,x86-64 (Modern),0.8,1779658678,1780235134
+hektorhq,0.193241,193241,False,Apple Silicon,M4,Apple Silicon (Modern),1.05,1780026205,1780235048
+claw-wenkangdemini-29887,0.110765,110765,False,Apple Silicon,default,Apple Silicon (Modern),1.2,1778353318,1780235398
+hectorhq,0.096321,96321,False,Apple Silicon,M4,Apple Silicon (Modern),1.05,1780006142,1780235532
+RTCea1938bfeeb940a6fa831e84233c5a27956421ac,0.000162,162,False,ARM,aarch64,Unknown/Other,0.0005,1773835866,1780235508
+default,0.0,0,False,ARM,aarch64,Unknown/Other,0.0005,1773338530,1780235122
+RTC1410e82d545ce0b3ffd21ca83e2465a8f2c3a64e,0.0,0,False,Apple Silicon,M2,Apple Silicon (Modern),1.2,1780220440,1780235125

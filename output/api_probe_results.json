@@ -1,0 +1,47 @@
+[
+  {
+    "sample": "{\"miners\":[{\"antiquity_multiplier\":1.2,\"device_arch\":\"default\",\"device_family\":\"Apple Silicon\",\"entropy_score\":0.0,\"first_attest\":1779174317,\"hardware_type\":\"Apple Silicon (Modern)\",\"last_attest\":1780235600,\"miner\":\"RTC219810c1e939b0f1a8887",
+    "status": 200,
+    "url": "https://rustchain.org/api/miners?limit=1000"
+  },
+  {
+    "sample": "{\"amount_i64\":0,\"amount_rtc\":0.0,\"miner_id\":\"RTC1410e82d545ce0b3ffd21ca83e2465a8f2c3a64e\"}\n",
+    "status": 200,
+    "url": "https://rustchain.org/wallet/balance?miner_id=RTC1410e82d545ce0b3ffd21ca83e2465a8f2c3a64e"
+  },
+  {
+    "sample": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n",
+    "status": 404,
+    "url": "https://rustchain.org/api/stats"
+  },
+  {
+    "sample": "{\"block_time\":600,\"chain_id\":\"rustchain-mainnet-v2\",\"epoch\":179,\"features\":[\"RIP-0005\",\"RIP-0008\",\"RIP-0009\",\"RIP-0142\",\"RIP-0143\",\"RIP-0144\"],\"pending_withdrawals\":0,\"security\":[\"no_mock_sigs\",\"mandatory_admin_key\",\"replay_protection\",\"val",
+    "status": 200,
+    "url": "https://50.28.86.131/api/stats"
+  },
+  {
+    "sample": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n",
+    "status": 404,
+    "url": "https://rustchain.org/api/wallets"
+  },
+  {
+    "sample": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n",
+    "status": 404,
+    "url": "https://rustchain.org/api/balances"
+  },
+  {
+    "sample": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n",
+    "status": 404,
+    "url": "https://rustchain.org/api/holders"
+  },
+  {
+    "sample": "<!doctype html>\n<html lang=en>\n<title>404 Not Found</title>\n<h1>Not Found</h1>\n<p>The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.</p>\n",
+    "status": 404,
+    "url": "https://rustchain.org/wallet/rich-list"
+  },
+  {
+    "sample": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n",
+    "status": 404,
+    "url": "https://rustchain.org/api/rich-list"
+  }
+]

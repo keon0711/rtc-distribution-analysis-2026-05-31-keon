@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="520" viewBox="0 0 760 520" role="img" aria-label="RTC Active-Visible Wallet Lorenz Curve">
+  <rect width="100%" height="100%" fill="#f8fafc"/>
+  <text x="72" y="30" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#0f172a">RTC Active-Visible Wallet Lorenz Curve</text>
+  <line x1="72" y1="416" x2="692" y2="416" stroke="#334155" stroke-width="2"/>
+  <line x1="72" y1="56" x2="72" y2="416" stroke="#334155" stroke-width="2"/>
+  <polyline points="72,416 692,56" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 6"/>
+  <polyline points="72.00,416.00 101.52,416.00 131.05,416.00 160.57,416.00 190.10,415.96 219.62,415.92 249.14,415.85 278.67,415.74 308.19,415.64 337.71,415.49 367.24,415.25 396.76,414.78 426.29,412.85 455.81,409.24 485.33,405.37 514.86,401.51 544.38,396.64 573.90,386.91 603.43,363.72 632.95,329.15 662.48,257.51 692.00,56.00" fill="none" stroke="#0f766e" stroke-width="4"/>
+  <text x="270.0" y="460" font-family="Arial, sans-serif" font-size="14" fill="#334155">Cumulative share of active-visible wallets</text>
+  <text x="20" y="300.0" transform="rotate(-90 20 300.0)" font-family="Arial, sans-serif" font-size="14" fill="#334155">Cumulative share of active-visible RTC</text>
+  <text x="610" y="76" font-family="Arial, sans-serif" font-size="13" fill="#64748b">equality</text>
+  <text x="610" y="106" font-family="Arial, sans-serif" font-size="13" fill="#0f766e">RTC curve</text>
+</svg>
